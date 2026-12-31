@@ -36,7 +36,7 @@ optional = true
 
 [dev-dependencies]
 clap = "4"
-colored = "2"
+colored = { package = "tinto", version = "0.1" }
 pbr = "1.0"
 prettytable-rs = "0.10"
 
